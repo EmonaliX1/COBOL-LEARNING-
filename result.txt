@@ -1,0 +1,7 @@
+Name: Emon, Course: COBOL
+Status: Learning File Handling
+Bangla      1: 85
+English     2: 90
+math        3: 78
+Social      4: 100
+ISlamic     5: 120
