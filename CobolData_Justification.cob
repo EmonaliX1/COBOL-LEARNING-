@@ -1,0 +1,45 @@
+>>SOURCE FORMAT FREE  
+IDENTIFICATION DIVISION.
+PROGRAM-ID. COBOLDATA-JUSTIFICATION.
+AUTHOR. OPENAI.
+
+ENVIRONMENT DIVISION.
+CONFIGURATION SECTION.
+SOURCE-COMPUTER.IBM-370.
+
+
+
+
+DATA DIVISION.
+WORKING-STORAGE SECTION.
+  01 NUM-A PIC 9(3).
+  01 NUM-B PIC 9(7).
+
+*> akhon alphabatic justificaation korob .
+    01 WORD-PHASE01 PIC  A(10) .
+    01 WORD-PHASE02 PIC  A(50).
+    01 WORD-PHASE03 PIC  A(50) JUSTIFIED RIGHT.
+
+*> Aitha amra number data jutifcation kolam.
+*> number justification hoy right to left and .
+*>THe alphabatic and numeric alhpabatic data justification hoy left to right.
+*> amra chalyey alphabatic ar justificaion change korthay parbo. 
+
+PROCEDURE DIVISION.
+    MOVE 120780 TO NUM-A.
+    DISPLAY "JUSTIFED RIGHT . NUM-A : " NUM-A 
+    MOVE 100 TO NUM-B.
+    DISPLAY "JUSTIFED RIGHT . NUM-B : " NUM-B
+
+*>  aither por  alhabatic justificatin check hocche .
+
+    MOVE "ALHAPHABATIC IS TRUE INSPIRE -- S" TO WORD-PHASE01 .
+    MOVE "ALHAPHABATIC IS TRUE INSPIRE -- S" TO WORD-PHASE02 .
+    MOVE "ALHAPHABATIC IS TRUE INSPIRE -- S" TO WORD-PHASE03 .
+
+    DISPLAY SPACE.
+    DISPLAY "JUSTIFIED LEFT AND INPUT IS GRATHER THEN VARIABLE SIZE :"  WORD-PHASE01
+    DISPLAY "JUSTIFIED LEFT BUT NOW SHOW : "  WORD-PHASE02
+    DISPLAY "JUSTIFED RIGHT  :" WORD-PHASE03.
+
+    STOP RUN.
